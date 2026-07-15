@@ -17,6 +17,8 @@ export const metadata: Metadata = {
   description: "Monitor and filter real-time appointment bookings synced from n8n automation workflows.",
 };
 
+import Sidebar from '@/components/Sidebar';
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -27,7 +29,12 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-row bg-gray-50/30 text-gray-900">
+        <Sidebar />
+        <div className="flex-1 min-w-0 overflow-x-hidden">
+          {children}
+        </div>
+      </body>
     </html>
   );
 }
