@@ -3,13 +3,14 @@
 import React from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Calendar, BarChart2, Layers } from 'lucide-react';
+import { Calendar, BarChart2, Layers, Inbox } from 'lucide-react';
 
 export default function Sidebar() {
   const pathname = usePathname();
 
   const navItems = [
     { name: 'Appointments', href: '/', icon: Calendar },
+    { name: 'Action Queue', href: '/followups', icon: Inbox },
     { name: 'Analytics', href: '/analytics', icon: BarChart2 },
   ];
 
