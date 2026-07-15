@@ -25,6 +25,7 @@ import {
   Sparkles
 } from 'lucide-react';
 import { Appointment } from './api/appointments/route';
+import AnalyticsDashboard from '../components/AnalyticsDashboard';
 
 export default function AppointmentDashboard() {
   const [appointments, setAppointments] = useState<Appointment[]>([]);
@@ -342,6 +343,9 @@ export default function AppointmentDashboard() {
             </div>
           </div>
         )}
+
+        {/* ANALYTICS DASHBOARD SECTION */}
+        <AnalyticsDashboard />
 
         {/* KPI CARDS */}
         <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
